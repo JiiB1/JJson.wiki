@@ -20,8 +20,10 @@ Published : _(WIP)_
     * Removed `getValueType()` for the use of all `is...` methods
 * Improved `JsonObject` structure comparison
     * Added `StructureComparison` class
-        * Added 2 `ignoreFields()` methods
-        * Added 2 `checkValue()` methods
+        * Added `ignoreFields()` method
+        * Added `checkValue()` method
+        * Added `compare()` method
+    * Changed `hasSameStructure()` return type from `Boolean` to `StructureComparison`
 
 --- 
 
