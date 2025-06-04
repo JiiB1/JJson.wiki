@@ -22,7 +22,6 @@ Published : _(WIP)_
     * Added `StructureComparison` class
         * Added 2 `ignoreFields()` methods
         * Added 2 `checkValue()` methods
-        * Added `compare()` method
 
 --- 
 
