@@ -1,0 +1,35 @@
+# Changelogs
+
+Here are stored all changelogs of this project, from the most recent to the oldest.
+
+---
+
+### **Version 0.2** : (WIP)
+
+* Renamed package `jiib.jsonparser` into `jiib.jsonutil`
+* Renamed `JsonParsedField` into `JsonField`
+* Renamed `JsonParsedObject` into `JsonObject`
+* Changed the `DottedPath` class into a new query system : 
+    * Added new package `jiib.jsonutil.query`
+    * Added `Query`, `NodeExpression`, `Node`, `Or`, `Match` and `Not` classes (into `jiib.jsonutil.query`)
+* Improved `JsonField` class
+    * Added `rename()` and `setValue()` methods
+    * Added `isString()`, `isInteger()`, `isDouble()`, `isBoolean()`, `isList()` and `isJsonObject()` methods
+    * Added `asString()`, `asInteger()`, `asDouble()`, `asBoolean()`, `asList()` and `asJsonObject()` methods
+    * Removed `getValueType()` for the use of all `is...` methods
+* Improved `JsonObject` structure comparison
+    * Added `StructureComparison` class
+        * Added 2 `ignoreFields()` methods
+        * Added 2 `checkValue()` methods
+        * Added `compare()` method
+
+--- 
+
+### Version 0.1 : dated 2025-05-15
+
+* First version pushed on git
+* Added new package `jiib.jsonparser`
+    * Added `JsonParser`, `JsonParsedField` and `JsonParsedObject` classes
+    * Added new package `jiib.jsonparser.util`
+        * Added `Pair` and `DottedPath` classes
+
