@@ -4,7 +4,8 @@ Here are stored all changelogs of this project, from the most recent to the olde
 
 ---
 
-### **Version 0.2** : (WIP)
+### **Version 0.2** 
+Published : _(WIP)_
 
 * Renamed package `jiib.jsonparser` into `jiib.jsonutil`
 * Renamed `JsonParsedField` into `JsonField`
@@ -25,7 +26,8 @@ Here are stored all changelogs of this project, from the most recent to the olde
 
 --- 
 
-### Version 0.1 : dated 2025-05-15
+### Version 0.1 
+Published : _2025-05-15_
 
 * First version pushed on git
 * Added new package `jiib.jsonparser`
