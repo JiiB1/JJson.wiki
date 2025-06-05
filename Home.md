@@ -1,6 +1,6 @@
 # Overview
 
-Hello ! I am _JiiB_, and welcome to my **JsonParser** repo.
+Hello ! I am _JiiB_, and welcome to my **JJson** repo (JiiB Json).
 
 ## What is this ?
 
@@ -16,5 +16,3 @@ Also it pleased me having an excuse to start such a project...
 ## Please
 
 This is one of my very first public project. So please, if you have any idea to improve the quality of this project, wanted features, or even unexpected issues / bugs, feel free to tell me, i would be more than happy to see whhat i could do.
-
-Also i'd like to give this project a better name than "JsonParser"... please send me your ideas !
