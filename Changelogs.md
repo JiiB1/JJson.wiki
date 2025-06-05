@@ -23,7 +23,7 @@ Published : _(WIP)_
         * Added `ignoreFields()` method
         * Added `checkValue()` method
         * Added `compare()` method
-    * Changed `hasSameStructure()` return type from `Boolean` to `StructureComparison`
+    * Renamed `hasSameStructure()` into `structureComparison()` and changed return type from `Boolean` to `StructureComparison`
 
 --- 
 
