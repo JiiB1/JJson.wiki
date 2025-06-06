@@ -7,7 +7,7 @@ Here are stored all changelogs of this project, from the most recent to the olde
 ### **Version 0.2** 
 Published : _(WIP)_
 
-* Renamed package `jiib.jsonparser` into `jiib.jsonutil`
+* Renamed package `jiib.jsonparser` into `jiib.jjson`
 * Renamed `JsonParsedField` into `JsonField`
 * Renamed `JsonParsedObject` into `JsonObject`
 * Changed the `DottedPath` class into a new query system : 
